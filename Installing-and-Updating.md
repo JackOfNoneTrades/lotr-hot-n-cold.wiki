@@ -10,6 +10,8 @@
 
 War of the Ring, Mo' Creatures, IvToolkit, EnviroMine, Custom NPCs, and Bad Mobs are optional. Install the dependencies required by whichever optional mods you use.
 
+Streams/Farseek, Greg Caves/Mycelium, and Wild Caves 3 are also optional. Their Middle-earth integrations are enabled by default when installed. See [rivers and caves](World-Generation) for switches and supported test versions.
+
 Place the mod jars in `.minecraft/mods`, start the game once, and then open:
 
 ```text
@@ -26,6 +28,8 @@ All new spawn and equipment lists are empty by default, so installing Hot N Cold
 4. Start the game once so Forge adds new settings, then close it before editing the config.
 
 Existing frost, heat, immunity, and EnviroMine settings keep their previous behavior.
+
+The restored world-generation settings use the same names as the earlier `streams-greg-wild-test4` build. Keep your existing choices. Cave and river changes apply only to newly generated terrain and require a Minecraft restart; spawn/equipment reload commands do not reload world-generation settings.
 
 ## Replacing Bad Mobs rules
 

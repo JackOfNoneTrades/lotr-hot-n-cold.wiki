@@ -17,6 +17,7 @@ This removes future natural animal spawns added by War of the Ring. It does not 
 - [Installing and updating](Installing-and-Updating)
 - [Controlling biome spawns](Spawn-Control)
 - [Customizing NPC equipment](NPC-Equipment)
+- [Rivers, caves, and cave decorations](World-Generation)
 - [Temperature and mod compatibility](Temperature-and-Compatibility)
 - [Commands, logs, and troubleshooting](Commands-and-Troubleshooting)
 - [Development and testing](Development-and-Testing)
@@ -30,6 +31,7 @@ This removes future natural animal spawns added by War of the Ring. It does not 
 - Target one NPC type, a custom group, a faction, or every LOTR NPC.
 - Configure hot and frosty biomes and mob immunity.
 - Provide LOTR biome temperatures to EnviroMine.
+- Generate Streams rivers, Greg Caves, and Wild Caves decorations in Middle-earth.
 - Use LOTR biomes in Custom NPCs.
 - Run War of the Ring on a dedicated server.
 

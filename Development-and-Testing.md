@@ -35,6 +35,18 @@ The fixture checks WOTR animal cleanup, global and regional blocks, every spawn 
 
 Modern-Java launch variants are also provided by the build. Development-only fixtures are not included in published jars.
 
+Add `-PworldgenCompatRuntime` to a development run to include Streams, Farseek, Greg Caves, Mycelium and Wild Caves 3. They remain optional compile-time dependencies and are not bundled in the published jar.
+
+## Obfuscated production tests
+
+`scripts/test-production.sh` launches genuine Minecraft/Forge release jars using a prepared Fjord test instance. Unlike a development launch, it checks the mappings and loading behavior used by players. Build its separate test fixture with:
+
+```sh
+./gradlew --no-configuration-cache build productionFixtureJar
+```
+
+See `scripts/README.md` in the main repository for prerequisites and profiles. The `combined` profile checks actual cave decorations and river-water blocks, then NPC spawning, equipment persistence and client synchronization in the same singleplayer session. Do not install the fixture jar in a normal playing instance.
+
 ## License
 
 LGPLv3 with the repository's SNEED license addition. See `LICENSE` in the main repository for the exact terms.

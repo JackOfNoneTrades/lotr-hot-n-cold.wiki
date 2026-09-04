@@ -72,6 +72,8 @@ Delete the existing `enviromineBiomeTemperatures` block and start the game once.
 
 EnviroMine Continuation is supported. Hot N Cold also warns about biome-ID collisions that can make EnviroMine use the wrong biome temperature.
 
+For Streams, Greg Caves and Wild Caves 3, see [rivers and caves](World-Generation).
+
 ## Custom NPCs
 
 When Custom NPCs is installed, Hot N Cold makes LOTR biomes available in its biome-selection interface.
