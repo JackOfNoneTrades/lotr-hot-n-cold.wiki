@@ -65,6 +65,8 @@ S:addedEntityBiomeRules <
 
 The category controls which spawn list selects an entity; it does not change the entity's behavior. For example, a chicken placed in `monster` remains a harmless chicken.
 
+Other mods can add more categories, but not every biome supports them. Hot N Cold safely skips missing lists when blocking or inspecting spawns. An addition to an unsupported category is skipped with a warning naming the biome and category; other valid rules still apply. An empty but supported category can still accept new spawns. `dump` marks unsupported categories, and `example` will not suggest an addition when none of the matching biomes supports it.
+
 ## What is preserved
 
 These settings control future natural and LOTR world-generation spawns. They do not remove existing mobs or disable:

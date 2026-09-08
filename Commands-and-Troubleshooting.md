@@ -70,6 +70,8 @@ Turn `printMobs`, `printBiomes`, and equipment logging off after troubleshooting
 
 ## Elephant crash
 
+If loading a world instead returns to the menu and the detailed FML log names `LOTRSpawnControl.removeBlockedEntries`, update Hot N Cold to a build containing the unsupported-spawn-category fix. Older builds could crash on a missing spawn list when any mob was blocked, including vanilla mobs. The fix does not require removing your block rules or disabling WOTR. This is a different error from the elephant's own spawn check below.
+
 For a crash in `MoCEntityElephant.func_70601_bi`, enable either the broad WOTR cleanup:
 
 ```properties
@@ -100,8 +102,9 @@ EnchantStartId=120
 
 ## Rules are accepted but nothing changes
 
-- Existing mobs and NPCs are never rewritten; find newly and naturally spawned ones.
-- Command and egg spawns intentionally bypass these rules.
+- Existing mobs and NPCs are never rewritten; test newly spawned ones.
+- Natural spawn blocking does not block command or egg spawns. Equipment rules can optionally cover LOTR eggs, structures, and invasions; enable the relevant source switch and `customizePersistentLOTREquipment`.
+- For equipment, `replaceExistingLOTREquipment=false` preserves occupied slots, including a soldier's normal helmet.
 - Check exact entity and item capitalization.
 - Run the relevant `explain` command.
 - Read the startup or reload summary for rejected values.

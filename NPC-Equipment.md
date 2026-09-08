@@ -1,8 +1,27 @@
 # Customizing NPC equipment
 
-Hot N Cold can randomize the gear of newly and naturally spawned LOTR NPCs. Existing NPCs and NPCs created with commands or spawn eggs are not changed.
+Hot N Cold can randomize the gear of newly spawned LOTR NPCs. By default, this covers natural spawns only. You can also enable LOTR spawn eggs, structures, and invasions. Existing NPCs and NPCs created directly with commands are not changed.
 
 All examples belong inside `.minecraft/config/hotncold.cfg`.
+
+## Include eggs, structures, and invasions
+
+Turn on any sources you want to use. All three switches are off by default:
+
+```properties
+B:customizeSpawnEggLOTREquipment=true
+B:customizeStructureLOTREquipment=true
+B:customizeInvasionLOTREquipment=true
+B:customizePersistentLOTREquipment=true
+```
+
+The egg option includes LOTR eggs used by a player or a dispenser. The structure option includes newly generated buildings and their NPC respawners. The invasion option covers newly spawned invasion waves.
+
+**The last line matters:** LOTR marks these NPCs as persistent (not meant to despawn). Without it, the existing persistent-NPC protection still skips them. Hired, custom-named, and quest-linked NPCs remain protected unless you explicitly enable their corresponding options below.
+
+Your normal gear rules are reused; no second equipment list is needed. Gear is selected once, after LOTR finishes setting up the NPC. Loading a saved world or reloading the configuration does not re-roll existing gear.
+
+Save the configuration and restart Minecraft, or run `/hotncold equipment reload` while playing. A restart already reads the settings; you do not also need the command. To test an egg, use a new, unnamed LOTR egg for the NPC named in your rule.
 
 ## Melee weapons
 
@@ -96,7 +115,7 @@ Only fill slots LOTR left empty:
 B:replaceExistingLOTREquipment=false
 ```
 
-This affects only future natural spawns.
+This affects only future spawns from enabled sources. If `false`, a soldier who already has a helmet keeps it; set it to `true` to replace that helmet with your chosen one.
 
 ## Special NPC protection
 
