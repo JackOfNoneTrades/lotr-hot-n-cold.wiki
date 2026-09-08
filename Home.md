@@ -18,6 +18,7 @@ This removes future natural animal spawns added by War of the Ring. It does not 
 - [Controlling biome spawns](Spawn-Control)
 - [Customizing NPC equipment](NPC-Equipment)
 - [Rivers, caves, and cave decorations](World-Generation)
+- [Lightning sounds](Sounds-and-Weather)
 - [Temperature and mod compatibility](Temperature-and-Compatibility)
 - [Commands, logs, and troubleshooting](Commands-and-Troubleshooting)
 - [Development and testing](Development-and-Testing)
@@ -32,6 +33,7 @@ This removes future natural animal spawns added by War of the Ring. It does not 
 - Configure hot and frosty biomes and mob immunity.
 - Provide LOTR biome temperatures to EnviroMine.
 - Generate Streams rivers, Greg Caves, and Wild Caves decorations in Middle-earth.
+- Optionally mute lightning's explosion sound without muting thunder or normal explosions.
 - Use LOTR biomes in Custom NPCs.
 - Run War of the Ring on a dedicated server.
 
